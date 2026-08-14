@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>ESP32 Smart Thermal Detector</title>
+
+  <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+  <!-- TITLE -->
+
+  <h1>
+    ESP32 SMART THERMAL DETECTOR
+  </h1>
+
+  <!-- MAIN CONTAINER -->
+
+  <div class="main-container">
+
+    <!-- THERMAL CAMERA -->
+
+    <div class="panel">
+
+      <h2>Thermal Camera</h2>
+
+      <canvas id="thermalCanvas"></canvas>
+
+    </div>
+
+    <!-- SENSOR INFO -->
+
+    <div class="panel">
+
+      <h2>Environment</h2>
+
+      <div class="info-box">
+
+        <p>Temperature:
+          <span id="temp">--</span>
+        </p>
+
+        <p>Humidity:
+          <span id="hum">--</span>
+        </p>
+
+        <p>Pressure:
+          <span id="pres">--</span>
+        </p>
+
+        <p>Gas:
+          <span id="gas">--</span>
+        </p>
+
+      </div>
+
+      <h2>Detection</h2>
+
+      <div class="info-box">
+
+        <p>Blob Size:
+          <span id="blob">--</span>
+        </p>
+
+        <p>Max Temp:
+          <span id="maxTemp">--</span>
+        </p>
+
+        <p>Human Detection:
+          <span id="human">--</span>
+        </p>
+
+        <p>Air Quality:
+          <span id="air">--</span>
+        </p>
+
+        <p>Mode:
+          <span id="mode">--</span>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
